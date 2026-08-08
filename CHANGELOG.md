@@ -12,6 +12,9 @@ Types of changes:
 - `Security` in case of vulnerabilities.
 
 <!-- ## Unreleased -->
+## Changed
+- changed TLV74318PDBVR to TLV7A0318PDBVR(C49261921)
+- moved ffc foot print to center
 
 ## 2.1.0 - 2025-10-18
 

@@ -39,6 +39,8 @@ production/
 
 # Backup
 *-backups/
+.history/
+.vscode/
 
 # OS
 .DS_Store
